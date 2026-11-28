@@ -13,7 +13,7 @@ The two extra weeks are for when things break.
 
 Each tool gets ticked and linked when it ships.
 
-- [ ] Tool 1
+- [x] Tool 1: [Brand marketing teardown](skills/brand-marketing-teardown/). Reverse-engineer any brand's marketing from free public sources, with links to every ad and an action playbook. ([prompt version](prompts/brand-marketing-teardown.md))
 - [ ] Tool 2
 - [ ] Tool 3
 - [ ] Tool 4
