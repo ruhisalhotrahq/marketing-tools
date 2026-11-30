@@ -14,8 +14,8 @@ The two extra weeks are for when things break.
 Each tool gets ticked and linked when it ships.
 
 - [x] Tool 1: [Brand marketing teardown](skills/brand-marketing-teardown/). Reverse-engineer any brand's marketing from free public sources, with links to every ad and an action playbook. ([prompt version](prompts/brand-marketing-teardown.md))
-- [ ] Tool 2
-- [ ] Tool 3
+- [x] Tool 2: [Company intelligence gatherer](skills/company-intelligence-gatherer/). Research any company like a strategist joining the account: website, every social channel (screen recordings welcome when LinkedIn blocks it), public sources, an evidence ledger, and only the questions it couldn't answer. ([prompt version](prompts/company-intelligence-gatherer.md))
+- [x] Tool 3: [Brand voice system builder](skills/brand-voice-system-builder/). One core voice built from what the brand actually publishes, adapted for product, each social platform, sales and support, with a copy-paste system prompt. ([prompt version](prompts/brand-voice-system-builder.md))
 - [ ] Tool 4
 - [ ] Tool 5
 - [ ] Tool 6
