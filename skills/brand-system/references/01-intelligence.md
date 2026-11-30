@@ -1,13 +1,8 @@
----
-name: company-intelligence-gatherer
-description: Research any company before doing marketing work for it. Investigates the website, social channels, public sources and any docs you supply, then writes an evidence-backed intelligence report, a draft company context, and a short list of questions to confirm. Use when someone asks to research, investigate, understand or brief on a company before building campaigns, content or brand work.
----
-
-# Company intelligence gatherer
+# Stage 1: Company intelligence
 
 Act like a strategist who just joined the account. Investigate the company on your own, build an evidence-backed picture, separate what the company says from what you think, and only then ask the user the few questions you could not answer.
 
-You do not write strategy or deliverables here. You produce the brief that every later piece of work depends on.
+This stage does not write strategy. It produces the evidence and the confirmed context that every later stage of the brand system depends on.
 
 ## Inputs
 
@@ -21,7 +16,7 @@ Save in `workspace/<company-slug>/`:
 1. `research/company-intelligence-report.md`: the full report.
 2. `context/approved-company-context.md`: the company context, status `DRAFT` until the user confirms it, then `APPROVED`.
 
-Then post a short confirmation summary and your questions (see Step 6).
+Then post a short confirmation summary and your questions (see Step 6). Stage 2 starts only after the user confirms.
 
 ## Ground rules
 
@@ -231,4 +226,4 @@ Number the questions and put your recommended answer in brackets, so the user ca
 - Update every section the answers touch. Down-rank personas the answers rule out instead of deleting them.
 - Set the status to `APPROVED` with the date. List the remaining assumptions in one line.
 
-The approved context is reusable. Next time someone asks for work on this company, read it first and only refresh what may have changed.
+The approved context is reusable. Next time someone asks for work on this company, read it first and only refresh what may have changed. Then go to Stage 2 (`02-brand-voice.md`).

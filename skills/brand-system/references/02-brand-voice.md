@@ -1,9 +1,4 @@
----
-name: brand-voice-system-builder
-description: Build a brand voice system and a copy-paste system prompt (V1) for any company, grounded in its real channels. One core voice, adapted across product, social (per platform), sales and customer support, with rules, sample lines and before/after rewrites. Use when someone asks for a brand voice, tone of voice guide, voice prompt, style guide or "make it sound like us".
----
-
-# Brand voice system builder
+# Stage 2: Brand voice
 
 Build one core voice that stays consistent, plus clear rules for how it changes by context. The output is a document a human can read and a system prompt any AI tool can follow.
 
@@ -11,12 +6,7 @@ Customer support should not sound like a LinkedIn post. Product microcopy should
 
 ## Inputs
 
-Best case:
-- `context/approved-company-context.md` and `research/company-intelligence-report.md` from the **company-intelligence-gatherer** skill.
-
-If those don't exist:
-- Run company-intelligence-gatherer first, **or**
-- Ask for the website, links to the social profiles, and any brand guidelines, and do a short voice audit yourself.
+- `context/approved-company-context.md` (status `APPROVED`) and `research/company-intelligence-report.md` from Stage 1. If they don't exist, run Stage 1 first.
 
 Also use anything the user supplies: brand guidelines, style guides, sales emails, support macros, product screenshots. **Supplied guidelines override inference.** Never invent voice evidence. If a channel was not observed, say so.
 
