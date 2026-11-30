@@ -2,6 +2,8 @@
 
 The short version of the [brand-system skill](../skills/brand-system/). Paste it into Claude (or any assistant with web search) and fill in the brackets. It works best in one long conversation, because each stage builds on the last.
 
+Only need one part? There's a [standalone prompt for each part](brand-system/) (intelligence, voice, positioning, personas, message architecture, pillars and formats, journey and touchpoints, content ideas, distribution, workbook). Each asks its own questions before it starts.
+
 ```
 Act as a senior brand strategist who just joined [COMPANY] ([WEBSITE]). Build its brand system in stages. Don't skip ahead.
 

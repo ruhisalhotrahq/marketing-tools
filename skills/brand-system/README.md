@@ -36,6 +36,23 @@ Then ask: *"Build the brand system for [Company] ([website])."*
 
 You can also run a single layer: *"Just the brand voice for [Company]."* It will still research and confirm first.
 
+## Prefer prompts?
+
+There's a [full prompt](../../prompts/brand-system.md), plus a [standalone prompt for each part](../../prompts/brand-system/):
+
+1. Intelligence
+2. Voice
+3. Positioning
+4. Personas
+5. Message architecture
+6. Pillars and formats
+7. Journey and touchpoints
+8. Content ideas
+9. Distribution
+10. Workbook
+
+Paste any one into Claude. It asks the questions it needs, then gets to work. Paste earlier outputs in and it skips what's already covered.
+
 ## Example
 
 The first run was on an Indian hiring platform.
