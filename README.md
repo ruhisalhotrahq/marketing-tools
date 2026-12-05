@@ -14,7 +14,7 @@ The two extra weeks are for when things break.
 Each tool gets ticked and linked when it ships.
 
 - [x] Tool 1: [Brand marketing teardown](skills/brand-marketing-teardown/). Reverse-engineer any brand's marketing from free public sources, with links to every ad and an action playbook (can also work as a great competitor research tool. ([prompt version](prompts/brand-marketing-teardown.md))
-- [x] Tool 2: [Brand system](skills/brand-system/). Give it a company name and website. It researches the brand like a strategist joining the account (screen recordings welcome when LinkedIn blocks it), confirms what it found, then builds the voice, positioning, personas, message architecture, content pillars, formats, journey, touchpoints, content ideas and a distribution map in one workbook. ([full prompt](prompts/brand-system.md) · [prompts for each part](prompts/brand-system/))
+- [ ] Tool 2
 - [ ] Tool 3
 - [ ] Tool 4
 - [ ] Tool 5
