@@ -14,7 +14,7 @@ The two extra weeks are for when things break.
 Each tool gets ticked and linked when it ships.
 
 - [x] Tool 1: [Brand marketing teardown](skills/brand-marketing-teardown/). Reverse-engineer any brand's marketing from free public sources, with links to every ad and an action playbook. ([prompt version](prompts/brand-marketing-teardown.md))
-- [ ] Tool 2
+- [x] Tool 2: [SEO Operations Framework](https://github.com/ruhisalhotrahq/seo-operations-framework). Run SEO for any company in six phases from one shared Claude workspace (the SEO Control Centre), with a 19-step content workflow, three approvals, prompts for every phase and a fully fictional worked example. Lives in its own repo.
 - [ ] Tool 3
 - [ ] Tool 4
 - [ ] Tool 5
