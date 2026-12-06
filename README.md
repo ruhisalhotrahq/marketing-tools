@@ -33,6 +33,10 @@ Each tool gets ticked and linked when it ships.
 
 Bigger tools live in their own repos. The list above links to them.
 
+### Bigger tools in their own repos
+
+- [SEO Operations Framework](https://github.com/ruhisalhotrahq/seo-operations-framework). Run SEO for any company in six phases from one shared Claude workspace (the SEO Control Centre), with a 19-step content workflow, three approvals, prompts for every phase and a fully fictional worked example.
+
 ## The story behind each tool
 
 Every tool gets a write-up on [Substack](https://substack.com/@sheknowsbrands): what it does, why I built it, and what broke.
