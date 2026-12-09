@@ -23,6 +23,7 @@ method) · **Weak** (marketing claim, no method shown).
 | Test angle/offer/audience, not words; 7-week recycle with new pain point | Hyperke (@atishayhyperke) engine write-up | Medium (practitioner, high volume) |
 | Score-and-rewrite loop, STOP/START lists, human approval gate | ericosiu/ai-marketing-skills outbound-engine | Method, not data |
 | Content + DM warming; 5-step DM ending in "leave this here" | @Andrewprints (Dec 2026) | Weak (sales post); account-farm method excluded |
+| Seven cold message rules: ego/pain first 5 words, deliver don't ask, signals, pattern interrupt, their language (incl. age group), value ladder, give before ask | Ruhi's practitioner rules (Dec 2026); consistent with reciprocity, specificity and follow-up data above | Medium – test per business |
 | Practitioner pattern: founder connect → one-line offer → 2 circle-backs → yes/no close | Ruhi's own experience | To be tested per business |
 
 ## Explicitly not used

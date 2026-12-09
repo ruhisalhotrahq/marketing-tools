@@ -6,15 +6,15 @@ Show every round. Be strict – a padded score is worse than none.
 
 | # | Lens | The question it asks | Common deductions |
 |---|---|---|---|
-| 1 | **Relevance & timing** | Is there a real reason this arrives now, for this person? | No trigger; "came across your profile" |
-| 2 | **Specificity** | Is there one detail only someone who looked could know? | Merge-field or AI-flattery personalisation |
-| 3 | **About them** | Is it about their problem, not our company? | Opens with I/We/our; feature list |
-| 4 | **Clarity** | Could they say back what we do and for whom after one read? | Jargon, vague value ("streamline", "synergy") |
-| 5 | **Credibility** | Is there believable proof, framed as experience? | Big ROI claims; fake stats; no proof at all |
+| 1 | **Signal & timing** | Is a real buying signal named, so they know why this arrives now? | No signal; "came across your profile"; stale signal |
+| 2 | **Opener (first 5 words)** | Do the first 5 words boost their ego or hit a pain, as a pattern interrupt (contradiction, observation, number, object)? | "Hi, hope you're well"; "My name is"; "I'm reaching out"; generic flattery |
+| 3 | **Delivered value** | Does it give something already done for them (list, audit, observation, Loom) before asking? | Promises ("we help you…"); asks before giving |
+| 4 | **Their language** | Does it sound like the buyer – their words, role, industry and age group? | Company jargon ("streamline", "synergy"); wrong register for their generation |
+| 5 | **Specificity & credibility** | One detail only someone who looked could know; believable proof? | Merge-field or AI-flattery personalisation; big ROI claims; fake stats |
 | 6 | **Ask size** | Can they answer in one word without committing time? | Meeting/calendar ask in message 1; two questions |
 | 7 | **Brevity & readability** | Fits a phone screen; short sentences; reads like a person talking? | Over channel length; walls of text; corporate tone |
 | 8 | **Respect & autonomy** | Easy to say no; no pressure, guilt or tricks? | Guilt, fake urgency, fake "Re:" |
-| 9 | **Sequence logic** | Does each step add something new and use the right channel? | "Just bumping"; same angle repeated; single channel |
+| 9 | **Follow-up ladder** | Does value climb with every step (sample → proof → bigger gift), on the right channel? | "Just bumping"; same value repeated; follow-ups that only ask |
 | 10 | **Deliverability & platform safety** | Will it land and keep the account safe? | Links/images in email 1, spam words, over platform limits, cold WhatsApp |
 
 ## Channel length limits (auto-deduct on lens 7 if exceeded)

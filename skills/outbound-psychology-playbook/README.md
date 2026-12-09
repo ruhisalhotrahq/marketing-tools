@@ -26,6 +26,18 @@ Then it runs in one of two modes.
 
 Every message is scored through 10 psychology lenses and rewritten until it scores 85/100 or more, with no lens below 6. Nothing gets sent without your approval.
 
+## The seven cold message rules
+
+Every message the skill writes follows these:
+
+1. **The first 5 words boost their ego or hit a pain.** Never "Hi, hope you're well".
+2. **Deliver, don't ask.** Not "we help you generate leads", but "I found 30 companies that match your ideal client profile".
+3. **Use a signal**, proof they're ready now: hiring for a role, a new product, new funding, a new market, running ads, a new sales hire, a new client, posting more content.
+4. **Pattern interrupt.** A contradiction ("you probably don't need more leads"), an observation ("your last 10 posts never mention what you sell"), a number ("you're hiring 4 salespeople") or an object (a screenshot, Loom, audit, customer list, redesigned page or competitor example).
+5. **Match their language**: their words, their role, their industry and their age group.
+6. **Follow-up ladder.** Value climbs with every follow-up: a sample, then proof, then a bigger gift.
+7. **Give before you ask, always.**
+
 ## Targets
 
 | Tier | Reply rate |
