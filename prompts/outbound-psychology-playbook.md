@@ -17,12 +17,17 @@ Tools I use: [e.g. Gmail, Instantly, Sales Navigator, HubSpot, or "none yet"].
 
 Rules for every message:
 - First line about them, never "I" or "We". One real detail, no fake personalisation.
-- Ask for interest, not time ("Worth a look?"). One question.
+- The first 5 words boost their ego (true, specific) or hit a pain point.
+- Deliver, don't ask: "I found 30 companies that match your ideal client profile", not "we help you generate leads".
+- Name a signal (hiring for a role, new product, funding, new market, running ads, new sales hire, new client, more content).
+- Pattern interrupt: a contradiction, an observation, a number or an object (screenshot, Loom, audit, list, redesigned page, competitor example).
+- Match their language: their words, role, industry and age group.
+- Ask permission, not time ("Want the list?"). One question.
 - Email 1 under 75 words, no links. LinkedIn/X first DM under 300 characters.
-- Each follow-up adds something new. End with a respectful close-the-loop message.
-- No fake "Re:", no guilt, no fake urgency. WhatsApp only after they've opted in.
+- Follow-up ladder: value climbs every time (sample → proof → bigger gift), then a respectful close-the-loop message.
+- Give before you ask, always. No fake "Re:", no guilt, no fake urgency. WhatsApp only after they've opted in.
 
-Score each message 0–10 on: relevance & timing, specificity, about them, clarity, credibility, ask size, brevity, respect, sequence logic, deliverability. Rewrite anything under 85/100 or with any lens under 6.
+Score each message 0–10 on: signal & timing, opener (first 5 words), delivered value, their language, specificity & credibility, ask size, brevity, respect, follow-up ladder, deliverability. Rewrite anything under 85/100 or with any lens under 6.
 
 Targets (reply rate = people replied ÷ people contacted): floor 5%, good 10%, amazing 20%+, aim 30%.
 Add capacity maths, a test plan (test audience, angle or offer, not single words; judge after ~100 people finish the sequence) and review dates: day 2–3 delivery, week 1 look only, weeks 2–3 decide.

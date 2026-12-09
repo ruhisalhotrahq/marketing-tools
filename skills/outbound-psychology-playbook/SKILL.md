@@ -70,6 +70,11 @@ data each tool can export for an audit and how to walk a first-timer through set
   sequences with `references/channel-playbooks.md`.
 
 ### Step 4 – Write, score, rewrite
+Write every message with the seven cold message rules in `references/psychology-principles.md`:
+first 5 words boost ego or hit a pain · deliver, don't ask ("I found 30 companies that match
+your ideal client profile", not "we help you generate leads") · name the signal · pattern
+interrupt (contradiction, observation, number, object) · match their language, including
+their age group · value climbs with every follow-up · give before you ask, always.
 Score every message with `references/message-scorer.md`. **Pass mark: 85/100, and no
 single lens below 6/10.** Below that, name the top 3 weaknesses, rewrite, re-score. Show
 each round's score table – the trail is part of the value. Never pad a score to pass.

@@ -87,15 +87,94 @@ report you as spam.
 
 ---
 
-## The 4-part shape of a message that works (any channel)
+## The cold message rules (apply to every first message, every channel)
 
-1. **Trigger** – the reason it's arriving now (principle 1, 4)
-2. **Problem/insight** – the thing they'll recognise (3, 6)
-3. **Proof or gift** – why believe you / something useful (5, 7)
-4. **Tiny ask** – one easy question (2, 10)
+These seven rules turn the principles above into how a message is actually written. Every
+message the skill writes must follow them, and the scorer checks them.
 
-Short channels (LinkedIn note, X DM, WhatsApp) can compress this to Trigger + Ask, with
-problem/proof in the next message.
+### Rule 1 – The first 5 words: ego or pain
+The preview line decides whether the message is opened. The first five words must do one of two jobs:
+- **Boost their ego** (honest, specific recognition): "Your pricing page teardown thread…",
+  "Congrats on the Series A…", "Your last launch got 400 comments…"
+- **Hit a pain point**: "Hiring 4 SDRs without pipeline?", "Most of your demo signups ghost…"
+Never spend them on "Hi, I hope you're well", "My name is…", "I'm reaching out because…".
+The compliment must be true and checkable – flattery that could apply to anyone fails.
+
+### Rule 2 – Deliver, don't ask
+Show the work instead of promising it. Replace a promise with something already done for them.
+| Instead of (promise) | Say (delivered) |
+|---|---|
+| "We help you generate leads" | "I found 30 companies that match your ideal client profile" |
+| "We can improve your conversion" | "I marked 3 drop-off points on your signup page" |
+| "We do content strategy" | "Your last 10 posts never mention what you sell – I rewrote two" |
+| "We help brands expand to the UK" | "Mapped 25 UK distributors that already carry brands like yours" |
+The ask then shrinks to permission: "Want the list?", "Should I send them over?"
+"I found / I made / I pulled" is allowed in line 2, because it is about work done for *them* –
+but never as the first 5 words.
+
+### Rule 3 – Use a signal (proof they're ready to buy now)
+A signal is evidence that a company is ready for you *right now*. No signal = guessing.
+Common signals: hiring for a relevant role · new sales hire · launched a new product ·
+raised funding · entered a new market · running ads · won a new client · posting more
+content · new leader in the buyer's seat · tech change · bad reviews about the problem you solve.
+Name the signal in the message so they know why it arrived today.
+
+### Rule 4 – Pattern interrupt
+Their brain has seen a thousand cold messages; the opener must break the pattern. Four kinds:
+| Type | Example |
+|---|---|
+| **Contradiction** | "You probably don't need more leads." |
+| **Observation** | "Your last 10 posts never mention what you sell." |
+| **Number** | "You're hiring 4 salespeople." |
+| **Object** | A screenshot, Loom, mini-audit, customer list, redesigned page, or a competitor example |
+A contradiction must be followed immediately by the reason ("…you need the 40% of demo
+signups who never show up"), or it reads as a gimmick. Objects can't go as links/attachments
+in cold email 1 (deliverability) – describe the object and offer it ("Want it?"), or use
+LinkedIn/X where images are fine.
+
+### Rule 5 – Match their language
+Write the way the buyer talks, not the way your company talks. Use the words they use in
+their posts, reviews, job ads and replies (pull exact phrases during research).
+- **Age group / generation shapes tone.** A 26-year-old D2C founder on X and a 55-year-old
+  manufacturing MD on email read differently: lowercase, casual and short for the first;
+  complete sentences, polite, no slang for the second. Match register, emoji use, formality
+  and references to their generation and their industry.
+- Match their role: founders talk revenue and time, marketers talk pipeline and CAC,
+  engineers talk speed and reliability.
+- If you wouldn't hear the phrase in their own team meeting, cut it.
+
+### Rule 6 – Follow-up ladder: value climbs every time
+Each follow-up gives *more* than the one before. Never "just bumping this".
+| Step | Value level | Example |
+|---|---|---|
+| 1 | Observation + offer | "Found 30 matching companies – want the list?" |
+| 2 | A sample of the thing | "Here are 3 of the 30, with why they fit" |
+| 3 | Proof | "How {peer} turned a list like this into 9 meetings" |
+| 4 | A bigger gift | A 2-minute Loom on their funnel, or the full list |
+| 5 | Close the loop | Leave the gift, make "no" easy |
+
+### Rule 7 – Give before you ask, always
+Every message gives something (an insight, a sample, a list, an observation) before any
+ask. If a message only asks, rewrite it. Meetings are asked for only after they've shown
+interest.
+
+---
+
+## The shape of a first message (any channel)
+
+1. **Opener (first 5 words)** – ego or pain, written as a pattern interrupt (Rules 1, 4)
+2. **Signal** – why this arrives today (Rule 3)
+3. **Delivered value** – what you already found or made for them (Rules 2, 7)
+4. **Permission ask** – one tiny question, in their language (Rule 5)
+
+> Subject: 30 companies for {company}
+> Hiring 4 SDRs before the pipeline exists? Saw the roles go up on Monday.
+> I found 30 companies that match your ideal client profile – 11 are actively looking
+> for what you sell this month.
+> Want the list?
+
+Short channels (LinkedIn note, X DM, WhatsApp) can compress to Opener + Delivered value +
+Ask, with the signal and proof in the next message.
 
 ## What the playbook does not use
 Manipulation that works once and burns the brand: fake replies/forwards, fake scarcity,

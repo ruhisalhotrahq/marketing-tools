@@ -15,9 +15,10 @@ How to choose:
 
 ### 1. Signal-triggered ("I saw X happen")
 **Psychology:** why now; relevance. **Expected:** Good → Amazing.
-**Trigger examples:** raised funding · hiring for a role your product supports or replaces ·
-new leader in the buyer's seat (first 90 days) · launched in a new country/city · started
-running ads · tech change · bad reviews about the problem you solve · posted about the problem.
+**Signal examples** (proof the company is ready to hire you now): hiring for a role your
+product supports or replaces · new sales hire · launched a new product · raised funding ·
+entered a new market · running ads · won a new client · posting more content · new leader in
+the buyer's seat (first 90 days) · tech change · bad reviews or posts about the problem you solve.
 **Shape:** trigger → what usually comes with that event → tiny ask.
 > "Saw {company} is hiring 3 SDRs. Teams adding reps usually hit {specific problem} around
 > month two. Worth a look at how {peer} handled it?"
@@ -37,7 +38,9 @@ Only real, approved clients and numbers.
 
 ### 4. Give-first teardown ("I made you something")
 **Psychology:** reciprocity; specificity; effort shown. **Expected:** Good → Amazing on small lists.
-A 3-point audit, a short Loom, a mock-up, a benchmark – about *their* business, not generic.
+Deliver instead of promising: a list of matching prospects, a 3-point audit, a short Loom, a
+redesigned page, a competitor example, a benchmark – about *their* business, not generic.
+> "I found 30 companies that match your ideal client profile – 11 are hiring sales reps right now. Want the list?"
 > "Spent 5 minutes on your pricing page – noted 3 things that usually cost signups. Want them?"
 Ask permission before sending the asset ("Want them?") – the yes is itself a reply.
 Best for high-value deals; costly per person, so keep lists small (20–100).

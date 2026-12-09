@@ -26,18 +26,30 @@ help pages, and stay well under them.
 **Copy rules**
 - Subject: 1–4 words, lowercase, could come from a colleague ("{company} hiring", "pricing page").
   No clickbait, no "Re:".
-- First line about them (company name, an observation, their post) – never "I", "We", "My name is", "Hope you're well".
-- Email 1: ≤ 3 sentences / ~25–75 words. One question. No calendar link.
+- Follow the seven cold message rules in `psychology-principles.md`:
+  1. **First 5 words** boost their ego (true, specific) or hit a pain point – never "I", "We",
+     "My name is", "Hope you're well". The preview text is these words.
+  2. **Deliver, don't ask**: "I found 30 companies that match your ideal client profile",
+     not "we help you generate leads".
+  3. **Name the signal** that makes today the right day.
+  4. **Pattern interrupt**: contradiction, observation, number or object.
+  5. **Their language**, matched to their role, industry and age group.
+  6. **Value climbs** with every follow-up.
+  7. **Give before you ask**, always.
+- Email 1: ≤ 3 sentences / ~25–75 words. One permission question ("Want the list?"). No calendar link.
+- Objects (screenshots, Loom, list) can't be attached or linked in email 1 – describe them and
+  offer them; send on "yes", or from email 2 onwards with one link.
 - Sign-off: first name only. Feels like a person, not a company.
 
-**Default sequence (4–5 emails over ~3 weeks)**
-| Step | Day | Job | Notes |
+**Default sequence – the value ladder (4–5 emails over ~3 weeks)**
+| Step | Day | Job | Example |
 |---|---|---|---|
-| 1 | 0 | Trigger + problem + tiny ask | Interest, not time |
-| 2 | 2–3 | New angle or proof | Same thread; no "just bumping" |
-| 3 | 6–8 | Gift or peer proof, new thread | Often books the most meetings – treat as its own email |
-| 4 | 12–14 | Different pain point or a one-liner ("Are you the right person for this, or is someone else?") | |
-| 5 | 18–21 | Close the loop (see §5) | Respectful, gives value, makes "no" easy |
+| 1 | 0 | Ego/pain opener + signal + delivered value + permission ask | "Hiring 4 SDRs before the pipeline exists? … I found 30 companies that match your ICP. Want the list?" |
+| 2 | 2–3 | Give a **sample** of the thing | "Here are 3 of the 30, with why each fits" |
+| 3 | 6–8 | **Proof**, new thread | "How {peer} turned a list like this into 9 meetings" – often books the most meetings |
+| 4 | 12–14 | A **bigger gift** or a different pain point | 2-minute Loom on their funnel, or the full list |
+| 5 | 18–21 | Close the loop (see §5) | Leave the gift, make "no" easy |
+Each step must give more than the last; if a follow-up only asks, rewrite it.
 After step 3 with no reply, consider switching channel (LinkedIn) instead of more email.
 
 ---
@@ -64,8 +76,12 @@ restriction – keep any tool within these limits.
 If they say no → stop. If no reply → stop on LinkedIn; recycle in 6–8 weeks with a new angle.
 
 **Step 2 template shape**
-> "Thanks for connecting, {name}. I help {type of company} {fix specific problem} – e.g. {peer}
-> {result}. Is {problem} on your plate this quarter?"
+Ego/pain opener, then what you do for them as something already delivered, then one question.
+> "{Ego or pain in 5 words}, {name}. I work with {type of company} on {problem} – already pulled
+> {delivered thing, e.g. 30 companies matching your ICP} for {company}. Want it?"
+> e.g. "Your launch post was everywhere, Priya. I help D2C brands get into retail – already
+> mapped 25 UK distributors that carry brands like yours. Want the list?"
+Steps 3–4 follow the value ladder: a sample, then proof, then a bigger gift.
 
 **Metrics:** acceptance rate (healthy > 30%), reply rate vs requests sent, reply rate vs accepted.
 
