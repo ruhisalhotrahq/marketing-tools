@@ -15,7 +15,7 @@ Each tool gets ticked and linked when it ships.
 
 - [x] Tool 1: [Brand marketing teardown](skills/brand-marketing-teardown/). Reverse-engineer any brand's marketing from free public sources, with links to every ad and an action playbook. ([prompt version](prompts/brand-marketing-teardown.md))
 - [x] Tool 2: [SEO Operations Framework](https://github.com/ruhisalhotrahq/seo-operations-framework). Run SEO for any company in six phases from one shared Claude workspace (the SEO Control Centre), with a 19-step content workflow, three approvals, prompts for every phase and a fully fictional worked example. Lives in its own repo.
-- [ ] Tool 3
+- [x] Tool 3: [Outbound psychology playbook](skills/outbound-psychology-playbook/). Plan, write, score and audit B2B outbound across cold email, LinkedIn, X and WhatsApp, built on the psychology of why strangers reply. Audit mode finds the weakest layer, and build mode gives you campaigns, sequences and a test plan. ([prompt version](prompts/outbound-psychology-playbook.md))
 - [ ] Tool 4
 - [ ] Tool 5
 - [ ] Tool 6
