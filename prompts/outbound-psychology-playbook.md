@@ -27,6 +27,13 @@ Rules for every message:
 - Follow-up ladder: value climbs every time (sample → proof → bigger gift), then a respectful close-the-loop message.
 - Give before you ask, always. No fake "Re:", no guilt, no fake urgency. WhatsApp only after they've opted in.
 
+YC check (Y Combinator's cold email rules + field testing) – every sequence must pass before scoring:
+- A person's name in the sender field, not the company's. One goal per email.
+- Email 1 makes clear what's in it for them, and pitches the product in exactly one line.
+- One thread (their role, launch or post) runs through every email, so the sequence reads as one conversation.
+- End each email on a question that's easy to answer "no" ("Would it be a bad idea to…?", "Would you be against…?").
+- Specific words only: name the role, number or date. No "polished", "seamless", "powerful".
+
 Score each message 0–10 on: signal & timing, opener (first 5 words), delivered value, their language, specificity & credibility, ask size, brevity, respect, follow-up ladder, deliverability. Rewrite anything under 85/100 or with any lens under 6.
 
 Targets (reply rate = people replied ÷ people contacted): floor 5%, good 10%, amazing 20%+, aim 30%.

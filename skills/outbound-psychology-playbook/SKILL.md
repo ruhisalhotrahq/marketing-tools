@@ -75,6 +75,12 @@ first 5 words boost ego or hit a pain · deliver, don't ask ("I found 30 compani
 your ideal client profile", not "we help you generate leads") · name the signal · pattern
 interrupt (contradiction, observation, number, object) · match their language, including
 their age group · value climbs with every follow-up · give before you ask, always.
+Then run the **YC check** in `references/yc-cold-email.md` (8 pass/fail checks from Y
+Combinator's cold email principles and field testing): a person in the sender field · one
+goal per email · what's in it for them is clear in email 1 · the product pitched in exactly
+one line · credibility shown or flagged · one thread connecting every email · each email ends
+on a question that's easy to answer "no" · specific words, no vague adjectives. Fix any fail
+before scoring.
 Score every message with `references/message-scorer.md`. **Pass mark: 85/100, and no
 single lens below 6/10.** Below that, name the top 3 weaknesses, rewrite, re-score. Show
 each round's score table – the trail is part of the value. Never pad a score to pass.
@@ -130,6 +136,7 @@ If the session offers a Docs artifact type, publish it as a doc; otherwise write
 | `references/audit-mode.md` | Campaigns are running |
 | `references/campaign-library.md` | Choosing what to run |
 | `references/channel-playbooks.md` | Writing sequences; reply handling |
+| `references/yc-cold-email.md` | Step 4: Y Combinator's cold email rules and the 8-point YC check, before scoring |
 | `references/message-scorer.md` | Before handing over any message |
 | `references/testing-and-targets.md` | Capacity maths, A/B tests, review timing, kill rules |
 | `references/evidence.md` | "Says who?" – sources and how much to trust them |
