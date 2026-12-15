@@ -23,6 +23,14 @@ Show every round. Be strict – a padded score is worse than none.
 - X DM 1: ≤ 300 characters.
 - WhatsApp: 2–3 sentences.
 
+## Before scoring: the YC check
+Run the 8 pass/fail checks in `yc-cold-email.md` first (person as sender, one goal, what's
+in it for them in email 1, one-line pitch, credibility shown or flagged, one thread across
+the sequence, an easy-"no" closing question, specific words). A sequence that fails any of
+them is rewritten before it's scored. Typical deductions when it isn't: no one-line pitch
+→ lens 4 (clarity); no benefit in email 1 → lens 3 (about them); emails that don't refer
+to each other → lens 9; vague adjectives → lens 2 (specificity) or lens 4.
+
 ## Read-aloud test
 Read it out loud. If you wouldn't say it to a stranger at a conference, rewrite it.
 

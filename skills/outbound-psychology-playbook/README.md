@@ -38,6 +38,19 @@ Every message the skill writes follows these:
 6. **Follow-up ladder.** Value climbs with every follow-up: a sample, then proof, then a bigger gift.
 7. **Give before you ask, always.**
 
+## The YC check
+
+Before a message is scored, it has to pass eight checks built on Y Combinator's cold email principles (Aaron Epstein, Startup School) and real campaign feedback:
+
+1. A person's name in the sender field, not the company's.
+2. One goal per email.
+3. What's in it for them is clear from email 1.
+4. The product pitched in exactly one line.
+5. Credibility shown, or flagged as missing. Never invented.
+6. One thread connecting every email, so the sequence reads like one conversation.
+7. Each email ends on a question that's easy to answer "no" ("Would it be a bad idea to…?").
+8. Specific words. No "polished", "seamless" or "powerful".
+
 ## Targets
 
 | Tier | Reply rate |
@@ -82,6 +95,7 @@ Then ask: *"Audit my outbound for [company]"* or *"Plan outbound campaigns for [
 | `references/audit-mode.md` | The 7 layers, what data to ask for, when to change what |
 | `references/campaign-library.md` | 10 campaign types and the offer ladder |
 | `references/channel-playbooks.md` | Email, LinkedIn, X and WhatsApp sequences, the close-the-loop message, reply handling |
+| `references/yc-cold-email.md` | Y Combinator's cold email rules, five rules added from field testing, and the 8-point YC check |
 | `references/message-scorer.md` | The 10-lens scorecard |
 | `references/testing-and-targets.md` | Capacity maths, testing small lists, review calendar, kill rules |
 | `references/tools-guide.md` | What to export from each tool, plus a path for first-timers |
@@ -89,7 +103,7 @@ Then ask: *"Audit my outbound for [company]"* or *"Plan outbound campaigns for [
 
 ## Where the thinking comes from
 
-Gong Labs data on cold email asks, the 2026 benchmark reports from Instantly, Belkins and Smartlead, Google's email sender guidelines and WhatsApp's business policy. Practitioner work from [@coldemailchris](https://x.com/coldemailchris) (the weakest layer sets your ceiling), [Hyperke](https://x.com/atishayhyperke) (test angle, offer and audience, not words), and Eric Siu's [outbound-engine](https://github.com/ericosiu/ai-marketing-skills/tree/main/outbound-engine) (score, rewrite, human approval). Plus the LinkedIn pattern I've seen work in my own outreach. Every source is rated in `references/evidence.md`, because most outbound numbers come from companies selling outbound tools.
+Gong Labs data on cold email asks, the 2026 benchmark reports from Instantly, Belkins and Smartlead, Google's email sender guidelines and WhatsApp's business policy. Practitioner work from [@coldemailchris](https://x.com/coldemailchris) (the weakest layer sets your ceiling), [Hyperke](https://x.com/atishayhyperke) (test angle, offer and audience, not words), and Eric Siu's [outbound-engine](https://github.com/ericosiu/ai-marketing-skills/tree/main/outbound-engine) (score, rewrite, human approval). Y Combinator's Startup School talk on cold email by Aaron Epstein, and the "no"-oriented question from Chris Voss's negotiation work. Plus the LinkedIn pattern I've seen work in my own outreach, and feedback from my own campaigns. Every source is rated in `references/evidence.md`, because most outbound numbers come from companies selling outbound tools.
 
 ## Limits
 

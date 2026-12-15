@@ -24,6 +24,9 @@ method) · **Weak** (marketing claim, no method shown).
 | Score-and-rewrite loop, STOP/START lists, human approval gate | ericosiu/ai-marketing-skills outbound-engine | Method, not data |
 | Content + DM warming; 5-step DM ending in "leave this here" | @Andrewprints (Dec 2026) | Weak (sales post); account-farm method excluded |
 | Seven cold message rules: ego/pain first 5 words, deliver don't ask, signals, pattern interrupt, their language (incl. age group), value ladder, give before ask | Ruhi's practitioner rules (Dec 2026); consistent with reciprocity, specificity and follow-up data above | Medium – test per business |
+| Warm intros roughly double or triple replies; one goal per email; be human; personalise; keep it short; show credibility; focus on their needs; clear call to action; person's name as sender; short subject; 2–4 spaced follow-ups; write by hand before automating | YC Startup School, Aaron Epstein, "How To Convert Customers With Cold Emails" (2024) | Medium – experienced practitioner, no dataset shown |
+| What's in it for them in email 1; product pitched in exactly one line; one thread connecting the sequence; cut vague adjectives | Feedback on a real founder-to-founder campaign (Dec 2026) | To be tested per business |
+| "No"-oriented closing questions ("Would it be a bad idea to…?") get more honest replies | Chris Voss, negotiation practice (Never Split the Difference) | Weak–Medium for cold email – test it |
 | Practitioner pattern: founder connect → one-line offer → 2 circle-backs → yes/no close | Ruhi's own experience | To be tested per business |
 
 ## Explicitly not used
