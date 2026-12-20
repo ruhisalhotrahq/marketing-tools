@@ -58,6 +58,13 @@ deal size, proof, voice, likely buyers and **signals** (events that make a buyer
 now). Then ask only what research couldn't answer, using `references/intake-questions.md`
 (max 6 questions at once). Confirm a 6-line summary before building.
 
+Then run a **buyer-mind interview**. Ask the user 6 to 9 provocative questions to answer *as*
+each buyer persona, out loud and messy (e.g. "Your CEO forwards this post with just '??'.
+What do you feel first?", "If you changed your process and it went wrong, who would you
+explain it to?", "What would make you open a cold email on a Tuesday?"). Build each
+sequence's opener, fear line and ask from their words, not from a framework. Note who each
+buyer answers to (a CHRO answers to the founder, so give them something they can forward).
+
 ### Step 2 – Ask about tools
 Ask which tools they use or plan to use per channel. `references/tools-guide.md` says what
 data each tool can export for an audit and how to walk a first-timer through setup.
@@ -81,6 +88,20 @@ goal per email · what's in it for them is clear in email 1 · the product pitch
 one line · credibility shown or flagged · one thread connecting every email · each email ends
 on a question that's easy to answer "no" · specific words, no vague adjectives. Fix any fail
 before scoring.
+
+Then run the **humanness pass**, also before scoring. Scoring rewards adding things, so on
+its own it can't catch an email that passes every rule and still reads like a pitch deck:
+- **Email 1 does one job: get a reply.** One piece of news or signal, one honest reaction,
+  one line about the product, one easy question. Around 80 words. Proof, features and offer
+  details move to the follow-ups.
+- **Read it aloud in the sender's voice.** Keep their own phrases if that's how they talk.
+  If it doesn't sound like them telling a friend some news, cut until it does.
+- **Every rewrite must cut as much as it adds.** If a round only adds a source, a fear, a
+  feature or an offer, undo it.
+- **Hunt for words that sell the other side**, e.g. praising assignments for showing
+  "thinking" when showing thinking is what the product sells.
+- **A story beats a headline.** A specific recent moment (a candidate who missed a bug and
+  got rejected) lands harder than a well-known announcement.
 Score every message with `references/message-scorer.md`. **Pass mark: 85/100, and no
 single lens below 6/10.** Below that, name the top 3 weaknesses, rewrite, re-score. Show
 each round's score table – the trail is part of the value. Never pad a score to pass.
@@ -125,6 +146,19 @@ If the session offers a Docs artifact type, publish it as a doc; otherwise write
   the same week teaches nothing.
 - **Respect "no".** "Not interested" or "remove me" ends every channel for that person.
 - One sequence = one audience + one reason to reach out. Never one message for everyone.
+- **Check the source, not the summary.** Open the original for every hook and claim. Check
+  the date (last year's news is not a hook), the scope (one team's post is not the whole
+  company's policy) and who said it (never send prospects to a competitor's post: trace it
+  to the primary source). Check claims about how a company built something (Meta runs its
+  AI interviews on a vendor, it didn't build the tech). If it can't be verified, cut it.
+- **One offer across the whole sequence.** If a prospect hears two offers, they trust neither.
+- **No vendor-sounding endings.** Avoid "Want me to send a sample report?" and "Reply 'X'
+  and I'll show you". Prefer an ask that uses what the prospect already has (their
+  take-home, their applicants, their open role), or a live look on a call.
+- **No guilt-trip or insulting breakup emails** ("ignoring this means you're fine with bad
+  hires"). Use "should I close this?" or "who's the right person?" instead.
+- **AI variables** (Lemlist and similar) must fit the sentence's grammar. Give the prompt a
+  word count, an example and a fallback, and test on 5 leads before the full list.
 
 ## Reference files
 

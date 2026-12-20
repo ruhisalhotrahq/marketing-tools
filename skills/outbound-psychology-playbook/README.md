@@ -51,6 +51,16 @@ Before a message is scored, it has to pass eight checks built on Y Combinator's 
 7. Each email ends on a question that's easy to answer "no" ("Would it be a bad idea to…?").
 8. Specific words. No "polished", "seamless" or "powerful".
 
+## The humanness pass
+
+Scoring rewards adding things, so an email can pass every rule and still read like a pitch deck. Before scoring, every message also goes through this:
+
+1. **Write from the buyer's answers.** Claude asks you a few questions to answer as the buyer (what would you feel, who would you answer to) and writes from your words.
+2. **Email 1 has one job: get a reply.** One piece of news, one honest reaction, one line on the product, one easy question. Proof and offer details move to the follow-ups.
+3. **Read it aloud in your voice.** Every rewrite must cut as much as it adds.
+4. **Check the source, not the summary.** The date, the scope and who said it. Never send prospects to a competitor's post.
+5. **One offer, and an ask that uses what they already have**, like their take-home or their applicants, instead of "Want a sample report?".
+
 ## Targets
 
 | Tier | Reply rate |
@@ -74,6 +84,7 @@ Reply rate means people who replied ÷ people contacted, across the whole sequen
 ## What it won't do
 
 - Fake "Re:" subject lines, fake familiarity, made-up stats or clients.
+- Guilt-trip breakup emails ("ignoring this means you're fine with bad hires").
 - Bought or aged accounts, proxies or account farms on LinkedIn or X.
 - Cold WhatsApp. WhatsApp's policy needs opt-in first, so here it's a follow-up channel only.
 - Legal advice. It flags the rules for your target countries and tells you to check them.
