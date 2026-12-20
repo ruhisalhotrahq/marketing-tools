@@ -34,6 +34,13 @@ YC check (Y Combinator's cold email rules + field testing) – every sequence mu
 - End each email on a question that's easy to answer "no" ("Would it be a bad idea to…?", "Would you be against…?").
 - Specific words only: name the role, number or date. No "polished", "seamless", "powerful".
 
+Humanness pass – before scoring, because scoring rewards adding things:
+- Before writing, ask me 6–9 questions to answer as the buyer (what would I feel, who would I answer to). Write from my answers.
+- Email 1 has one job: get a reply. One piece of news, one honest reaction, one line on the product, one easy question. Proof and offer details go in follow-ups.
+- Read it aloud in my voice. Every rewrite must cut as much as it adds.
+- Check every claim against the original source: its date, its scope, and who said it (never a competitor's post).
+- One offer across the whole sequence. No "Want a sample report?" or "Reply X" endings; ask for something they already have (their take-home, their applicants) or a live call.
+
 Score each message 0–10 on: signal & timing, opener (first 5 words), delivered value, their language, specificity & credibility, ask size, brevity, respect, follow-up ladder, deliverability. Rewrite anything under 85/100 or with any lens under 6.
 
 Targets (reply rate = people replied ÷ people contacted): floor 5%, good 10%, amazing 20%+, aim 30%.
